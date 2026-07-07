@@ -1,0 +1,249 @@
+[versions]
+# Shared KMP Libraries Versions
+cmp-core-errors = "1.0.02"
+cmp-core-utils = "1.0.02"
+cmp-core-design = "1.0.02"
+cmp-core-ui = "1.0.02"
+cmp-core-navigation = "1.0.02"
+cmp-core-viewmodel = "1.0.02"
+cmp-core-screen-plugins = "1.0.02"
+cmp-core-system = "1.0.02"
+cmp-core-system-actions = "1.0.02"
+cmp-core-browser-ui = "1.0.02"
+
+cmp-service-networking = "1.0.02"
+cmp-service-storage = "1.0.02"
+cmp-service-feature-flag = "1.0.02"
+cmp-service-security = "1.0.02"
+cmp-service-permissions = "1.0.02"
+cmp-service-analytics = "1.0.02"
+cmp-service-ads = "1.0.02"
+cmp-service-image = "1.0.02"
+
+cmp-domain-app-domains = "1.0.02"
+cmp-domain-auth = "1.0.02"
+cmp-domain-address = "1.0.02"
+cmp-domain-categories = "1.0.02"
+cmp-domain-feed = "1.0.02"
+cmp-domain-generalinfo = "1.0.02"
+cmp-domain-gift = "1.0.02"
+cmp-domain-home = "1.0.02"
+cmp-domain-order = "1.0.02"
+cmp-domain-product = "1.0.02"
+
+cmp-dev-settings-api = "1.0.02"
+cmp-dev-settings = "1.0.02"
+cmp-dev-menu = "1.0.02"
+gradle = "8.13.0"
+browser = "1.8.0"
+kotlin = "2.2.20"
+coreKtx = "1.17.0"
+junit = "4.13.2"
+junitVersion = "1.3.0"
+espressoCore = "3.7.0"
+lifecycleRuntimeKtx = "2.10.0"
+androidxNavigation = "2.9.0"
+activityCompose = "1.11.0"
+composeBom = "2025.09.01"
+firebaseBom = "33.16.0"
+ktor = "3.2.3"
+ksp = "2.2.20-2.0.3"
+gson = "2.13.2"
+coroutines = "1.10.2"
+appcompat = "1.8.0"
+material = "1.13.0"
+runtimeAndroid = "1.8.3"
+coilCompose = "3.0.4"
+activityKtx = "1.10.1"
+securityCrypto = "1.0.0"
+splashscreen = "1.2.0"
+kotlinSerialization = "1.7.3"
+nav3 = "1.0.0"
+viewmodel-nav3 = "2.10.0"
+credentials = "1.3.0"
+googleid = "1.1.1"
+lifecycleViewmodelAndroid = "2.10.0"
+material3Android = "1.4.0"
+google-places = "4.4.1"
+crashAnalytics = "3.0.6"
+googleServices = "4.4.4"
+datastorePref = "1.2.0"
+truth = "1.1.3"
+coroutinesTest = "1.7.1"
+mockito = "5.11.0"
+firebaseAppDistribution = "5.1.1"
+mockitoKotlin = "5.2.1"
+coreTesting = "2.2.0"
+dependencyGraphGenerator = "0.8.0"
+koin = "4.0.0"
+composeMultiplatform = "1.10.3"
+gitliveFirebase = "1.13.0"
+kotlinxDatetime = "0.7.1"
+stripe = "20.48.0"
+detekt = "1.23.6"
+ktlint = "12.1.0"
+dependencyCheck = "9.0.9"
+coroutinesPlayServices = "1.7.3"
+googlePlacesLegacy = "3.3.0"
+playServicesAds = "23.3.0"
+
+[libraries]
+
+# cmp-common-libs artifacts
+cmp-core-errors = { group = "com.blueb.cmp", name = "core-errors", version.ref = "cmp-core-errors" }
+cmp-core-utils = { group = "com.blueb.cmp", name = "core-utils", version.ref = "cmp-core-utils" }
+cmp-core-design = { group = "com.blueb.cmp", name = "core-design", version.ref = "cmp-core-design" }
+cmp-core-ui = { group = "com.blueb.cmp", name = "core-ui", version.ref = "cmp-core-ui" }
+cmp-core-navigation = { group = "com.blueb.cmp", name = "core-navigation", version.ref = "cmp-core-navigation" }
+cmp-core-viewmodel = { group = "com.blueb.cmp", name = "core-viewmodel", version.ref = "cmp-core-viewmodel" }
+cmp-core-screen-plugins = { group = "com.blueb.cmp", name = "core-screen-plugins", version.ref = "cmp-core-screen-plugins" }
+cmp-core-system = { group = "com.blueb.cmp", name = "core-system", version.ref = "cmp-core-system" }
+cmp-core-system-actions = { group = "com.blueb.cmp", name = "core-system-actions", version.ref = "cmp-core-system-actions" }
+cmp-core-browser-ui = { group = "com.blueb.cmp", name = "core-browser-ui", version.ref = "cmp-core-browser-ui" }
+
+cmp-service-networking = { group = "com.blueb.cmp", name = "service-networking", version.ref = "cmp-service-networking" }
+cmp-service-storage = { group = "com.blueb.cmp", name = "service-storage", version.ref = "cmp-service-storage" }
+cmp-service-feature-flag = { group = "com.blueb.cmp", name = "service-feature-flag", version.ref = "cmp-service-feature-flag" }
+cmp-service-security = { group = "com.blueb.cmp", name = "service-security", version.ref = "cmp-service-security" }
+cmp-service-permissions = { group = "com.blueb.cmp", name = "service-permissions", version.ref = "cmp-service-permissions" }
+cmp-service-analytics = { group = "com.blueb.cmp", name = "service-analytics", version.ref = "cmp-service-analytics" }
+cmp-service-ads = { group = "com.blueb.cmp", name = "service-ads", version.ref = "cmp-service-ads" }
+cmp-service-image = { group = "com.blueb.cmp", name = "service-image", version.ref = "cmp-service-image" }
+
+cmp-domain-app-domains = { group = "com.blueb.cmp", name = "domain-app-domains", version.ref = "cmp-domain-app-domains" }
+cmp-domain-auth = { group = "com.blueb.cmp", name = "domain-auth", version.ref = "cmp-domain-auth" }
+cmp-domain-address = { group = "com.blueb.cmp", name = "domain-address", version.ref = "cmp-domain-address" }
+cmp-domain-categories = { group = "com.blueb.cmp", name = "domain-categories", version.ref = "cmp-domain-categories" }
+cmp-domain-feed = { group = "com.blueb.cmp", name = "domain-feed", version.ref = "cmp-domain-feed" }
+cmp-domain-generalinfo = { group = "com.blueb.cmp", name = "domain-generalinfo", version.ref = "cmp-domain-generalinfo" }
+cmp-domain-gift = { group = "com.blueb.cmp", name = "domain-gift", version.ref = "cmp-domain-gift" }
+cmp-domain-home = { group = "com.blueb.cmp", name = "domain-home", version.ref = "cmp-domain-home" }
+cmp-domain-order = { group = "com.blueb.cmp", name = "domain-order", version.ref = "cmp-domain-order" }
+cmp-domain-product = { group = "com.blueb.cmp", name = "domain-product", version.ref = "cmp-domain-product" }
+
+cmp-dev-settings-api = { group = "com.blueb.cmp", name = "dev-settings-api", version.ref = "cmp-dev-settings-api" }
+cmp-dev-settings = { group = "com.blueb.cmp", name = "dev-settings", version.ref = "cmp-dev-settings" }
+cmp-dev-menu = { group = "com.blueb.cmp", name = "dev-menu", version.ref = "cmp-dev-menu" }
+androidx-material-icons-extended = { group = "androidx.compose.material", name = "material-icons-extended", version = "1.6.1" }
+androidx-core-ktx = { group = "androidx.core", name = "core-ktx", version.ref = "coreKtx" }
+activity-ktx = { module = "androidx.activity:activity-ktx", version.ref = "activityKtx" }
+androidx-browser = { group = "androidx.browser", name = "browser", version.ref = "browser" }
+
+gradle = { module = "com.android.tools.build:gradle", version.ref = "gradle" }
+junit = { group = "junit", name = "junit", version.ref = "junit" }
+androidx-junit = { group = "androidx.test.ext", name = "junit", version.ref = "junitVersion" }
+androidx-espresso-core = { group = "androidx.test.espresso", name = "espresso-core", version.ref = "espressoCore" }
+
+androidx-lifecycle-runtime-ktx = { group = "androidx.lifecycle", name = "lifecycle-runtime-ktx", version.ref = "lifecycleRuntimeKtx" }
+androidx-activity-compose = { group = "androidx.activity", name = "activity-compose", version.ref = "activityCompose" }
+
+androidx-compose-bom = { group = "androidx.compose", name = "compose-bom", version.ref = "composeBom" }
+androidx-ui = { group = "androidx.compose.ui", name = "ui" }
+androidx-ui-graphics = { group = "androidx.compose.ui", name = "ui-graphics" }
+androidx-ui-tooling = { group = "androidx.compose.ui", name = "ui-tooling" }
+androidx-ui-tooling-preview = { group = "androidx.compose.ui", name = "ui-tooling-preview" }
+androidx-ui-test-manifest = { group = "androidx.compose.ui", name = "ui-test-manifest" }
+androidx-ui-test-junit4 = { group = "androidx.compose.ui", name = "ui-test-junit4" }
+
+androidx-material3 = { group = "androidx.compose.material3", name = "material3" }
+androidx-material3-android = { group = "androidx.compose.material3", name = "material3-android", version.ref = "material3Android" }
+
+kotlin-gradle-plugin = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }
+kotlinx-serialization-json = { group = "org.jetbrains.kotlinx", name = "kotlinx-serialization-json", version.ref = "kotlinSerialization" }
+
+ktor-client-core = { group = "io.ktor", name = "ktor-client-core", version.ref = "ktor" }
+ktor-client-android = { group = "io.ktor", name = "ktor-client-android", version.ref = "ktor" }
+ktor-client-okhttp = { group = "io.ktor", name = "ktor-client-okhttp", version.ref = "ktor" }
+ktor-client-darwin = { group = "io.ktor", name = "ktor-client-darwin", version.ref = "ktor" }
+ktor-client-content-negotiation = { group = "io.ktor", name = "ktor-client-content-negotiation", version.ref = "ktor" }
+ktor-client-logging = { group = "io.ktor", name = "ktor-client-logging", version.ref = "ktor" }
+ktor-serialization-kotlinx-json = { module = "io.ktor:ktor-serialization-kotlinx-json", version.ref = "ktor" }
+ktor-client-mock = { group = "io.ktor", name = "ktor-client-mock", version.ref = "ktor" }
+
+google-truth = { group = "com.google.truth", name = "truth", version.ref = "truth" }
+kotlinx-coroutines-test = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-test", version.ref = "coroutinesTest" }
+mockito-core = { group = "org.mockito", name = "mockito-core", version.ref = "mockito" }
+mockito-kotlin = { group = "org.mockito.kotlin", name = "mockito-kotlin", version.ref = "mockitoKotlin" }
+androidx-core-testing = { group = "androidx.arch.core", name = "core-testing", version.ref = "coreTesting" }
+
+gson = { group = "com.google.code.gson", name = "gson", version.ref = "gson" }
+
+kotlinx-coroutinesCore = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-core", version.ref = "coroutines" }
+kotlinx-coroutinesAndroid = { group = "org.jetbrains.kotlinx", name = "kotlinx-coroutines-android", version.ref = "coroutines" }
+kotlinx-datetime = { group = "org.jetbrains.kotlinx", name = "kotlinx-datetime", version.ref = "kotlinxDatetime" }
+
+androidx-navigation-compose = { group = "androidx.navigation", name = "navigation-compose", version.ref = "androidxNavigation" }
+
+androidx-appcompat = { group = "androidx.appcompat", name = "appcompat", version.ref = "appcompat" }
+material = { group = "com.google.android.material", name = "material", version.ref = "material" }
+
+androidx-runtime-android = { group = "androidx.compose.runtime", name = "runtime-android", version.ref = "runtimeAndroid" }
+
+compose-foundation = { group = "androidx.compose.foundation", name = "foundation" }
+
+coil-compose = { group = "io.coil-kt.coil3", name = "coil-compose", version.ref = "coilCompose" }
+coil-network-okhttp = { group = "io.coil-kt.coil3", name = "coil-network-okhttp", version.ref = "coilCompose" }
+coil-network-ktor3 = { group = "io.coil-kt.coil3", name = "coil-network-ktor3", version.ref = "coilCompose" }
+
+androidx-splashscreen = { group = "androidx.core", name = "core-splashscreen", version.ref = "splashscreen" }
+
+androidx-navigation3-runtime = { module = "androidx.navigation3:navigation3-runtime", version.ref = "nav3" }
+androidx-navigation3-ui = { module = "androidx.navigation3:navigation3-ui", version.ref = "nav3" }
+androidx-lifecycle-viewmodel-navigation3 = { module = "androidx.lifecycle:lifecycle-viewmodel-navigation3", version.ref = "viewmodel-nav3" }
+androidx-lifecycle-viewmodel-android = { group = "androidx.lifecycle", name = "lifecycle-viewmodel-android", version.ref = "lifecycleViewmodelAndroid" }
+
+firebase-bom = { group = "com.google.firebase", name = "firebase-bom", version.ref = "firebaseBom" }
+firebase-analytics-ktx = { group = "com.google.firebase", name = "firebase-analytics" }
+firebase-crashlytics-ktx = { group = "com.google.firebase", name = "firebase-crashlytics" }
+firebase-storage-ktx = { group = "com.google.firebase", name = "firebase-storage" }
+firebase-common-ktx = { group = "com.google.firebase", name = "firebase-common" }
+firebase-auth = { group = "com.google.firebase", name = "firebase-auth" }
+firebase-messaging = { group = "com.google.firebase", name = "firebase-messaging" }
+
+security-crypto = { group = "androidx.security", name = "security-crypto", version.ref = "securityCrypto" }
+datastore-preferences = { group = "androidx.datastore", name = "datastore-preferences", version.ref = "datastorePref" }
+
+androidx-credentials = { group = "androidx.credentials", name = "credentials", version.ref = "credentials" }
+androidx-credentials-play-services-auth = { group = "androidx.credentials", name = "credentials-play-services-auth", version.ref = "credentials" }
+
+google-places = { group = "com.google.android.libraries.places", name = "places", version.ref = "google-places" }
+google-identity = { group = "com.google.android.libraries.identity.googleid", name = "googleid", version.ref = "googleid" }
+google-play-services-ads = { group = "com.google.android.gms", name = "play-services-ads", version.ref = "playServicesAds" }
+firebase-auth-ktx = { group = "com.google.firebase", name = "firebase-auth-ktx" }
+
+gitlive-firebase-auth = { group = "dev.gitlive", name = "firebase-auth", version.ref = "gitliveFirebase" }
+
+stripe-android = { group = "com.stripe", name = "stripe-android", version.ref = "stripe" }
+
+koin-bom = { group = "io.insert-koin", name = "koin-bom", version.ref = "koin" }
+koin-core = { group = "io.insert-koin", name = "koin-core", version.ref = "koin" }
+koin-android = { group = "io.insert-koin", name = "koin-android", version.ref = "koin" }
+koin-androidx-compose = { group = "io.insert-koin", name = "koin-androidx-compose", version.ref = "koin" }
+
+detekt-gradle-plugin = { module = "io.gitlab.arturbosch.detekt:detekt-gradle-plugin", version.ref = "detekt" }
+ktlint-gradle = { module = "org.jlleitschuh.gradle:ktlint-gradle", version.ref = "ktlint" }
+dependency-check-gradle = { module = "org.owasp:dependency-check-gradle", version.ref = "dependencyCheck" }
+
+koin-compose = { group = "io.insert-koin", name = "koin-compose", version.ref = "koin" }
+koin-compose-viewmodel = { group = "io.insert-koin", name = "koin-compose-viewmodel", version.ref = "koin" }
+
+kotlinx-coroutines-play-services = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-play-services", version.ref = "coroutinesPlayServices" }
+
+google-places-legacy = { group = "com.google.android.libraries.places", name = "places", version.ref = "googlePlacesLegacy" }
+
+stripe-paymentsheet = { group = "com.stripe", name = "paymentsheet", version.ref = "stripe" }
+
+jetbrains-compose-ui-tooling-preview = { group = "org.jetbrains.compose.ui", name = "ui-tooling-preview", version.ref = "composeMultiplatform" }
+jetbrains-compose-components-resources = { group = "org.jetbrains.compose.components", name = "components-resources", version.ref = "composeMultiplatform" }
+
+[plugins]
+kotlin-compose = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+kotlinAndroidKsp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
+
+serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+google-services = { id = "com.google.gms.google-services", version.ref = "googleServices" }
+firebase-crashlytics = { id = "com.google.firebase.crashlytics", version.ref = "crashAnalytics" }
+firebase-appdistribution = { id = "com.google.firebase.appdistribution", version.ref = "firebaseAppDistribution" }
+dependency-graph-generator = { id = "com.vanniktech.dependency.graph.generator", version.ref = "dependencyGraphGenerator" }
+kotlinMultiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
+jetbrainsCompose = { id = "org.jetbrains.compose", version.ref = "composeMultiplatform" }
