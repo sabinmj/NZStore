@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.MyApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="windowSplashScreenBackground">@color/white</item>
+        <item name="windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
+        <item name="windowSplashScreenIconBackgroundColor">@color/white</item>
+        <item name="postSplashScreenTheme">@style/Theme.MyApp.NoSplash</item>
+    </style>
+
+    <style name="Theme.MyApp.NoSplash" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Your app styling here -->
+    </style>
+</resources>
+
+<!--
+
+
+    Just recheck your Gradle dependencies more carefully, there is a difference between
+
+    implementation 'androidx.compose.material3:material3:1.2.0-alpha04'
+    and
+
+    implementation 'com.google.android.material:material:1.11.0-alpha01'
+    While the first one is needed for Jetpack Compose, the second one is for Android MDC. Adding the second one will fix your issue and Theme.Material3.Light.NoActionBar will be accessible from your theme.xml file.&ndash;&gt;
+-->
